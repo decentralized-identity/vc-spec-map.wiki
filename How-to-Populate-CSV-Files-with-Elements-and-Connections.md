@@ -1,0 +1,22 @@
+For each map there are two CSV files. One file defines the elements in the map the other file defines the connections between the elements.
+For the maps in this repo the standard columns for each CSV file type (element, connections) are:
+
+### Elements CSV
+|Label|Tags|Type|Title|Document Type|URL|Description|
+|---|---|---|---|---|---|---|
+* Label - the slug text that should appear on the element - usually a hyphenated sort name for the specification document
+* Tags - Could vary by element but in the initial maps is used to at least tag the organization that is controlling the specification document such as W3C, DIF, IETF etc. Can be blank when not under the control of a recognized organization. Some elements may have multiple bodies associated with it such as when the document indicate it is a W3C document but is not homed in a W3C working group. Tags for other attributes may be added as well. 
+* Type - the element type. In the initial maps this is either core or non-core. Core indicates documents under the control of an organization that is part of the Identity/VC community such as did-core. Non-core represents all other documents- examples of non-core would be an IETF JWK spec as it is not a spec under the maintenance of the Identity/VC community
+* Title - the full title of the document; the long name
+* Document Type - indicates whether it is an information draft, RFC, standards candidate etc. The value of "other" is used for anything without a recognized document type. If the element is not a document at all then the field can be left blank; this is useful when using an element as a placeholder for a bunch of similar type documents too numerous to list.
+* URL - the URL to the document
+* Description - additional notes or text that are wished to further describe the document.
+
+### Connections CSV
+|From|To|Type|Label|
+|---|---|---|---|
+
+* From - the "from" element label or id for the connection
+* To - the "to" element label or id for the connection
+* Type - the connection type such as depends, references, relates etc.
+* Label - the label that should be show for that connection usually and at the moment always this is the same as the Type value.
