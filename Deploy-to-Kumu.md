@@ -16,7 +16,7 @@ This document will outline the artifacts required to deploy to [kumu](kumu.io) a
 5. Check the data tables and confirm there are no elements listed
 6. If any elements remains delete the rows or find the map on which they exist and delete them the same way prior elements were deleted
 7. (optional) Go into the workspace screen and delete the trash 
-8. Import the kumu-vc-spec-map-defintion.json file
+8. Import the kumu-vc-spec-map-definition.json file
 9. Import the vc-spec-map-elements.csv file
 10. Import the vc-spec-map-connections.csv file
 11. Confirm that maps render and appear as expected.
