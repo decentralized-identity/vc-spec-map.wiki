@@ -27,5 +27,10 @@ For the maps in this repo the standard columns for each CSV file type (element, 
 
 * From - the "from" element label or id for the connection
 * To - the "to" element label or id for the connection
-* Type - the connection type such as depends, references, relates etc.
+* Type - the connection type such as depends, references, relates etc. Con values but not an exhaustive list is:
+   * depends
+   * references
+   * implements
+   * extends
+   * related
 * Label - the label that should be show for that connection usually and at the moment always this is the same as the Type value.
