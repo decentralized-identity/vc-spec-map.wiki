@@ -11,6 +11,15 @@ For the maps in this repo the standard columns for each CSV file type (element, 
 * Document Type - indicates whether it is an information draft, RFC, standards candidate etc. The value of "other" is used for anything without a recognized document type. If the element is not a document at all then the field can be left blank; this is useful when using an element as a placeholder for a bunch of similar type documents too numerous to list.
 * URL - the URL to the document
 * Description - additional notes or text that are wished to further describe the document.
+* Repo URL - the URL to the version control repository for the specification document
+* Maturity - a simple indicator for clustering, coloring, performing analysis etc. that indicates the maturity stage relative to being a standard. Common values but not an exhaustive list is:
+   * EMPTY
+   * Informational
+   * Draft
+   * Community Group
+   * Working Group
+   * Candidate Recommendation
+   * Standard
 
 ### Connections CSV
 |From|To|Type|Label|
