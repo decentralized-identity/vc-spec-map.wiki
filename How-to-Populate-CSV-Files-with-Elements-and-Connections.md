@@ -6,7 +6,11 @@ For the maps in this repo the standard columns for each CSV file type (element, 
 |---|---|---|---|---|---|---|---|---|
 * Label - the slug text that should appear on the element - usually a hyphenated sort name for the specification document
 * Tags - Could vary by element but in the initial maps is used to at least tag the organization that is controlling the specification document such as W3C, DIF, IETF etc. Can be blank when not under the control of a recognized organization. Some elements may have multiple bodies associated with it such as when the document indicate it is a W3C document but is not homed in a W3C working group. Tags for other attributes may be added as well. 
-* Type - the element type. In the initial maps this is either core or non-core. Core indicates documents under the control of an organization that is part of the Identity/VC community such as did-core. Non-core represents all other documents- examples of non-core would be an IETF JWK spec as it is not a spec under the maintenance of the Identity/VC community
+* Type - the element type. core, non-core or intermediate. 
+   * core indicates documents under the control of an organization that is part of the Identity/VC community such as did-core. 
+   * non-core represents all other documents- examples of non-core would be an IETF JWK spec as it is not a spec under the maintenance of the Identity/VC community
+   * intermediate represents a logical connection for a 1 to many relationship to other core and non-core documents. For example if Spec A depends on the use of either Spec B or Spec C.
+      * the label for the intermediate type should be [PARENT-ELEMENT_LABEL]-1-of-[a-z] for example for well-known-did with a 1 to many intermediate the label should be well-known-did-1-of-a. If a parent element had multiple such relationships then the final character is incremented to make each intermediate type unique such as [PARENT]-1-of-a and [PARENT]-1-of-b
 * Title - the full title of the document; the long name
 * Document Type - indicates whether it is an information draft, RFC, standards candidate etc. The value of "other" is used for anything without a recognized document type. If the element is not a document at all then the field can be left blank; this is useful when using an element as a placeholder for a bunch of similar type documents too numerous to list.
 * URL - the URL to the document
