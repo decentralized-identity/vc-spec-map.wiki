@@ -2,8 +2,8 @@ For each map there are two CSV files. One file defines the elements in the map t
 For the maps in this repo the standard columns for each CSV file type (element, connections) are:
 
 ### Elements CSV
-|Label|Tags|Type|Title|Document Type|URL|Description|Repo URL|Maturity
-|---|---|---|---|---|---|---|---|---|
+|Label|Tags|Type|Title|Document Type|URL|Description|Repo URL|Maturity|Spec Last Reviewed Date
+|---|---|---|---|---|---|---|---|---|---|
 * Label - the slug text that should appear on the element - usually a hyphenated sort name for the specification document
 * Tags - Could vary by element but in the initial maps is used to at least tag the organization that is controlling the specification document such as W3C, DIF, IETF etc. Can be blank when not under the control of a recognized organization. Some elements may have multiple bodies associated with it such as when the document indicate it is a W3C document but is not homed in a W3C working group. Tags for other attributes may be added as well. 
 * Type - the element type. core, non-core or intermediate. 
@@ -24,6 +24,7 @@ For the maps in this repo the standard columns for each CSV file type (element, 
    * Working Group
    * Candidate Recommendation
    * Standard
+* Spec Last Reviewed Date - The date in MM/DD/YYYY format for when the specification was last reviewed for any changes that would impact the map.
 
 ### Connections CSV
 |From|To|Type|Label|
