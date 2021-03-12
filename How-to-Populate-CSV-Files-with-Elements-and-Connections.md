@@ -5,6 +5,7 @@ For the maps in this repo the standard columns for each CSV file type (element, 
 |Label|Tags|Type|Title|Document Type|URL|Description|Repo URL|Maturity|Spec Last Reviewed Date
 |---|---|---|---|---|---|---|---|---|---|
 * Label - the slug text that should appear on the element - usually a hyphenated sort name for the specification document
+   * Each label should be unique within all element type labels. This is not required by the kumu map but is needed for logical map navigation and use.
 * Tags - Could vary by element but in the initial maps is used to at least tag the organization that is controlling the specification document such as W3C, DIF, IETF etc. Can be blank when not under the control of a recognized organization. Some elements may have multiple bodies associated with it such as when the document indicate it is a W3C document but is not homed in a W3C working group. Tags for other attributes may be added as well. 
 * Type - the element type. core, non-core or intermediate. 
    * core indicates documents under the control of an organization that is part of the Identity/VC community such as did-core. 
