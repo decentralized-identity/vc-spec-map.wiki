@@ -1,7 +1,7 @@
 For each map there are two CSV files. One file defines the elements in the map the other file defines the connections between the elements.
 For the maps in this repo the standard columns for each CSV file type (element, connections) are:
 
-### Elements CSV
+### Elements CSV: /diagrams/vc-spec-map/vc-spec-map-elements.csv
 |Label|Tags|Type|Title|Document Type|URL|Description|Repo URL|Maturity|Spec Last Reviewed Date
 |---|---|---|---|---|---|---|---|---|---|
 * Label - the slug text that should appear on the element - usually a hyphenated sort name for the specification document
@@ -29,13 +29,13 @@ For the maps in this repo the standard columns for each CSV file type (element, 
    * Standard
 * Spec Last Reviewed Date - The date in MM/DD/YYYY format for when the specification was last reviewed for any changes that would impact the map.
 
-### Connections CSV
+### Connections CSV: /diagrams/vc-spec-map/vc-spec-map-connections.csv
 |From|To|Type|Label|
 |---|---|---|---|
 
 * From - the "from" element label or id for the connection
 * To - the "to" element label or id for the connection
-* Type - the connection type such as depends, references, relates etc. Con values but not an exhaustive list is:
+* Type - the connection type. Should be one of the following:
    * depends
    * references
    * implements
