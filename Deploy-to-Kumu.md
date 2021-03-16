@@ -19,7 +19,7 @@ This document will outline the artifacts required to deploy to [kumu](kumu.io) a
 8.  Import the vc-spec-map-elements.csv file.
 9.  Import the vc-spec-map-connections.csv file.
 10. Import the kumu-vc-spec-map-definition.json file.
-11. After importing the kumu-vc-spec-map-definition.json file go expand out the left hand information panel and click to save the changes from the definition file.
+11. After importing the kumu-vc-spec-map-definition.json file expand out the left hand information panel and click to save the changes from the imported definition file.
 12. (Optional but recommended) For the default view specifically but a nice to have on all the views go into the advanced editor in the kumu interface and add the version number to the title control value and save. e.g. change "Verifiable Credentials Specification Map" to "Verifiable Credentials Specification Map v1.4.3";
 13. Confirm that the map and views render and appear as expected.
 
