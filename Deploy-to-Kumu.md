@@ -16,9 +16,10 @@ This document will outline the artifacts required to deploy to [kumu](kumu.io) a
 5.  Check the data tables and confirm there are no elements listed.
 6.  If any elements remains delete the rows in the table or find the view on which they exist and delete them the same way prior elements were deleted
 7.  (optional) Go into the workspace admin screen and delete the trash. This may only be an option if you are the owner of the kumu workspace. 
-8.  Import the kumu-vc-spec-map-definition.json file.
-9.  Import the vc-spec-map-elements.csv file.
-10. Import the vc-spec-map-connections.csv file.
-11. (Optional but recommended) For the default view specifically but a nice to have on all the views go into the advanced editor in the kumu interface and add the version number to the title control value and save. e.g. change "Verifiable Credentials Specification Map" to "Verifiable Credentials Specification Map v1.4.3";
-12. Confirm that the map and views render and appear as expected.
+8.  Import the vc-spec-map-elements.csv file.
+9.  Import the vc-spec-map-connections.csv file.
+10. Import the kumu-vc-spec-map-definition.json file.
+11. After importing the kumu-vc-spec-map-definition.json file go expand out the left hand information panel and click to save the changes from the definition file.
+12. (Optional but recommended) For the default view specifically but a nice to have on all the views go into the advanced editor in the kumu interface and add the version number to the title control value and save. e.g. change "Verifiable Credentials Specification Map" to "Verifiable Credentials Specification Map v1.4.3";
+13. Confirm that the map and views render and appear as expected.
 
